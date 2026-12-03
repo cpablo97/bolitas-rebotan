@@ -452,7 +452,7 @@ function startProcessingLoop() {
 }
 
 // 5. Ball Spawner
-const ballImageSrcs = ['assets/IMG_6659.PNG', 'assets/IMG_6660.PNG'];
+const ballImageSrcs = ['assets/IMG_6659.PNG', 'assets/IMG_6660.PNG', 'assets/4e15a7c5-db0b-40d7-a524-f8aa33a6c3b0.webp'];
 const ballImages = ballImageSrcs.map(src => {
     const img = new Image();
     img.src = src;
